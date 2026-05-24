@@ -80,7 +80,7 @@ nav ul li a:hover {
 
 .hero {
     width: 100%;
-    min-height: 50vh;
+    min-height: 75vh;
     display: flex;
     justify-content: space-between;
     align-items: center;
